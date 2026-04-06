@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style/style.css">
+</head>
+<body>
+    <div class="app">
+        <div class="sidebar container">
+            <p>Drawer</p>
+            <div class="coms" id="coms">
+                <div class="com">
+                    <div class="name">com1</div>
+                    <div class="sub-coms">
+                        <div class="sub-com">show com</div>
+                    </div>
+                    <div class="controls">
+                        <button class="edit-btn">Edit</button>
+                        <button class="delete-btn">Delete</button>
+                    </div>
+                </div>
+                <div class="com">
+                    <div class="name">com2</div>
+                    <div class="sub-coms">
+                        <div class="sub-com">show com</div>
+                    </div>
+                    <div class="controls">
+                        <button class="edit-btn">Edit</button>
+                        <button class="delete-btn">Delete</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="content">
+            <header class="container">
+                <div class="tool-group">
+                    <input type="text" id="componentName" placeholder="Component Name...">
+                    <label class="file-label">
+                        <span>📁</span>
+                        <input type="file" id="imageInput" accept="image/*">
+                    </label>
+                    <button id="processBtn" class="primary-btn">Save</button>
+                </div>
+                <div class="painter-tools">
+                    <input type="color" id="colorPicker">
+                </div>
+            </header>
+            <div class="board-container container">
+                <div id="board">
+
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="./js/app.js" type="module"></script>
+</body>
+</html>
